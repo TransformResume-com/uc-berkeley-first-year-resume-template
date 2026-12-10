@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-berkeley-first-year-resume-template?ref=github)
 
-![UC Berkeley First Year Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cb6-b659-7149-bf21-ac238c3ba651/1796853879761.webp)
+![UC Berkeley First Year Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25cb6-b659-7149-bf21-ac238c3ba651/1796853879761.webp)
 
 [Download the sample PDF](uc-berkeley-first-year-resume-template.pdf)
 
